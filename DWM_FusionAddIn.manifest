@@ -1,0 +1,11 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "addin",
+    "author": "Hank Wayland (TSPFounder)",
+    "description": {
+        "": "Dream World Maker local HTTP backend for FusionLibrary. Exposes parameter, document, export, and script-execution endpoints on localhost:18750."
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true,
+    "version": "0.2.0"
+}
